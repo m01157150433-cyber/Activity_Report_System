@@ -1,0 +1,27 @@
+# Dependencies / vendor
+/vendor/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & cache
+*.log
+/tmp/
+/cache/
+
+# Local uploads (keep folder, ignore files)
+/uploads/*
+!/uploads/.gitkeep
+
+# Optional local overrides
+includes/db.local.php
